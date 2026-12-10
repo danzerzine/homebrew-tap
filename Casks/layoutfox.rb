@@ -1,9 +1,9 @@
 cask "layoutfox" do
   arch arm: "", intel: "-intel"
 
-  version "1.4.1"
-  sha256 arm:   "8544c7881310ab48c589807d6255752292598794f1bd744e0476b8b0f44f5e07",
-         intel: "d3efa8e1368b7dce2d15a3e655c68627c58a4f88b100edb9e4ce6bed9064e4ba"
+  version "1.4.2"
+  sha256 arm:   "360eeae3334604d68808960383c19cdcd22ce3208043c96a6b7d01f6d7b4df99",
+         intel: "da521f712c7198606e6618e98a2de1e3ca165c3e25cdfbab8ca8effaf3e98118"
 
   url "https://github.com/danzerzine/LayoutFox-releases/releases/download/v#{version}/LayoutFox-mac#{arch}.zip"
   name "LayoutFox"
